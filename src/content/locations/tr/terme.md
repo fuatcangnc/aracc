@@ -1,16 +1,16 @@
 ---
-title: "Services in Terme"
-description: "Services for customers in Terme, Samsun."
+title: "Terme bölgesindeki hizmetlerimiz"
+description: "Terme, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Terme"
-tldr: "We serve Terme, Samsun."
+tldr: "Terme, Samsun bölgesine hizmet veriyoruz."
 order: 53
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Terme?"
-    answer: "We serve customers in Terme, Samsun."
+  - question: "Terme bölgesinde neler sunuyorsunuz?"
+    answer: "Terme, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Terme, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Terme, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

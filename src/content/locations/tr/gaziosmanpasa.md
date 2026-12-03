@@ -1,16 +1,16 @@
 ---
-title: "Services in Gaziosmanpaşa"
-description: "Services for customers in Gaziosmanpaşa, İstanbul."
+title: "Gaziosmanpaşa bölgesindeki hizmetlerimiz"
+description: "Gaziosmanpaşa, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Gaziosmanpaşa"
-tldr: "We serve Gaziosmanpaşa, İstanbul."
+tldr: "Gaziosmanpaşa, İstanbul bölgesine hizmet veriyoruz."
 order: 20
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Gaziosmanpaşa?"
-    answer: "We serve customers in Gaziosmanpaşa, İstanbul."
+  - question: "Gaziosmanpaşa bölgesinde neler sunuyorsunuz?"
+    answer: "Gaziosmanpaşa, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Gaziosmanpaşa, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Gaziosmanpaşa, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

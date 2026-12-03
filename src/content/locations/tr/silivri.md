@@ -1,16 +1,16 @@
 ---
-title: "Services in Silivri"
-description: "Services for customers in Silivri, İstanbul."
+title: "Silivri bölgesindeki hizmetlerimiz"
+description: "Silivri, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Silivri"
-tldr: "We serve Silivri, İstanbul."
+tldr: "Silivri, İstanbul bölgesine hizmet veriyoruz."
 order: 32
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Silivri?"
-    answer: "We serve customers in Silivri, İstanbul."
+  - question: "Silivri bölgesinde neler sunuyorsunuz?"
+    answer: "Silivri, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Silivri, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Silivri, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

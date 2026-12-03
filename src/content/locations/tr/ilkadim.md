@@ -1,16 +1,16 @@
 ---
-title: "Services in İlkadım"
-description: "Services for customers in İlkadım, Samsun."
+title: "İlkadım bölgesindeki hizmetlerimiz"
+description: "İlkadım, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "İlkadım"
-tldr: "We serve İlkadım, Samsun."
+tldr: "İlkadım, Samsun bölgesine hizmet veriyoruz."
 order: 48
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in İlkadım?"
-    answer: "We serve customers in İlkadım, Samsun."
+  - question: "İlkadım bölgesinde neler sunuyorsunuz?"
+    answer: "İlkadım, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for İlkadım, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa İlkadım, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

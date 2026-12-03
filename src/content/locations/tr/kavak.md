@@ -1,16 +1,16 @@
 ---
-title: "Services in Kavak"
-description: "Services for customers in Kavak, Samsun."
+title: "Kavak bölgesindeki hizmetlerimiz"
+description: "Kavak, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Kavak"
-tldr: "We serve Kavak, Samsun."
+tldr: "Kavak, Samsun bölgesine hizmet veriyoruz."
 order: 49
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Kavak?"
-    answer: "We serve customers in Kavak, Samsun."
+  - question: "Kavak bölgesinde neler sunuyorsunuz?"
+    answer: "Kavak, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Kavak, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Kavak, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

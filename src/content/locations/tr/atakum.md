@@ -1,16 +1,16 @@
 ---
-title: "Services in Atakum"
-description: "Services for customers in Atakum, Samsun."
+title: "Atakum bölgesindeki hizmetlerimiz"
+description: "Atakum, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Atakum"
-tldr: "We serve Atakum, Samsun."
+tldr: "Atakum, Samsun bölgesine hizmet veriyoruz."
 order: 43
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Atakum?"
-    answer: "We serve customers in Atakum, Samsun."
+  - question: "Atakum bölgesinde neler sunuyorsunuz?"
+    answer: "Atakum, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Atakum, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Atakum, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

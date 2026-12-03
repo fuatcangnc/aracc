@@ -1,16 +1,16 @@
 ---
-title: "Services in Güngören"
-description: "Services for customers in Güngören, İstanbul."
+title: "Güngören bölgesindeki hizmetlerimiz"
+description: "Güngören, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Güngören"
-tldr: "We serve Güngören, İstanbul."
+tldr: "Güngören, İstanbul bölgesine hizmet veriyoruz."
 order: 21
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Güngören?"
-    answer: "We serve customers in Güngören, İstanbul."
+  - question: "Güngören bölgesinde neler sunuyorsunuz?"
+    answer: "Güngören, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Güngören, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Güngören, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

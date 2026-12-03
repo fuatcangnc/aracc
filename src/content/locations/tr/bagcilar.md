@@ -1,16 +1,16 @@
 ---
-title: "Services in Bağcılar"
-description: "Services for customers in Bağcılar, İstanbul."
+title: "Bağcılar bölgesindeki hizmetlerimiz"
+description: "Bağcılar, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Bağcılar"
-tldr: "We serve Bağcılar, İstanbul."
+tldr: "Bağcılar, İstanbul bölgesine hizmet veriyoruz."
 order: 4
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Bağcılar?"
-    answer: "We serve customers in Bağcılar, İstanbul."
+  - question: "Bağcılar bölgesinde neler sunuyorsunuz?"
+    answer: "Bağcılar, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Bağcılar, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Bağcılar, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

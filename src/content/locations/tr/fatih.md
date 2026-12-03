@@ -1,16 +1,16 @@
 ---
-title: "Services in Fatih"
-description: "Services for customers in Fatih, İstanbul."
+title: "Fatih bölgesindeki hizmetlerimiz"
+description: "Fatih, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Fatih"
-tldr: "We serve Fatih, İstanbul."
+tldr: "Fatih, İstanbul bölgesine hizmet veriyoruz."
 order: 19
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Fatih?"
-    answer: "We serve customers in Fatih, İstanbul."
+  - question: "Fatih bölgesinde neler sunuyorsunuz?"
+    answer: "Fatih, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Fatih, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Fatih, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

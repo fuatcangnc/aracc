@@ -1,16 +1,16 @@
 ---
-title: "Services in Canik"
-description: "Services for customers in Canik, Samsun."
+title: "Canik bölgesindeki hizmetlerimiz"
+description: "Canik, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Canik"
-tldr: "We serve Canik, Samsun."
+tldr: "Canik, Samsun bölgesine hizmet veriyoruz."
 order: 46
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Canik?"
-    answer: "We serve customers in Canik, Samsun."
+  - question: "Canik bölgesinde neler sunuyorsunuz?"
+    answer: "Canik, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Canik, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Canik, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

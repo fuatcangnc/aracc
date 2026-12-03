@@ -1,16 +1,16 @@
 ---
-title: "Services in Sultanbeyli"
-description: "Services for customers in Sultanbeyli, İstanbul."
+title: "Sultanbeyli bölgesindeki hizmetlerimiz"
+description: "Sultanbeyli, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Sultanbeyli"
-tldr: "We serve Sultanbeyli, İstanbul."
+tldr: "Sultanbeyli, İstanbul bölgesine hizmet veriyoruz."
 order: 34
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Sultanbeyli?"
-    answer: "We serve customers in Sultanbeyli, İstanbul."
+  - question: "Sultanbeyli bölgesinde neler sunuyorsunuz?"
+    answer: "Sultanbeyli, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Sultanbeyli, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Sultanbeyli, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

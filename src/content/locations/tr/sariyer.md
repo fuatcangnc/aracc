@@ -1,16 +1,16 @@
 ---
-title: "Services in Sarıyer"
-description: "Services for customers in Sarıyer, İstanbul."
+title: "Sarıyer bölgesindeki hizmetlerimiz"
+description: "Sarıyer, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Sarıyer"
-tldr: "We serve Sarıyer, İstanbul."
+tldr: "Sarıyer, İstanbul bölgesine hizmet veriyoruz."
 order: 30
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Sarıyer?"
-    answer: "We serve customers in Sarıyer, İstanbul."
+  - question: "Sarıyer bölgesinde neler sunuyorsunuz?"
+    answer: "Sarıyer, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Sarıyer, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Sarıyer, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

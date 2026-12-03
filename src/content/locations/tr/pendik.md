@@ -1,16 +1,16 @@
 ---
-title: "Services in Pendik"
-description: "Services for customers in Pendik, İstanbul."
+title: "Pendik bölgesindeki hizmetlerimiz"
+description: "Pendik, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Pendik"
-tldr: "We serve Pendik, İstanbul."
+tldr: "Pendik, İstanbul bölgesine hizmet veriyoruz."
 order: 28
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Pendik?"
-    answer: "We serve customers in Pendik, İstanbul."
+  - question: "Pendik bölgesinde neler sunuyorsunuz?"
+    answer: "Pendik, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Pendik, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Pendik, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

@@ -1,16 +1,16 @@
 ---
-title: "Services in Büyükçekmece"
-description: "Services for customers in Büyükçekmece, İstanbul."
+title: "Büyükçekmece bölgesindeki hizmetlerimiz"
+description: "Büyükçekmece, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Büyükçekmece"
-tldr: "We serve Büyükçekmece, İstanbul."
+tldr: "Büyükçekmece, İstanbul bölgesine hizmet veriyoruz."
 order: 13
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Büyükçekmece?"
-    answer: "We serve customers in Büyükçekmece, İstanbul."
+  - question: "Büyükçekmece bölgesinde neler sunuyorsunuz?"
+    answer: "Büyükçekmece, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Büyükçekmece, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Büyükçekmece, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

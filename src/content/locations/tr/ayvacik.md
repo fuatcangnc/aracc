@@ -1,16 +1,16 @@
 ---
-title: "Services in Ayvacık"
-description: "Services for customers in Ayvacık, Samsun."
+title: "Ayvacık bölgesindeki hizmetlerimiz"
+description: "Ayvacık, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Ayvacık"
-tldr: "We serve Ayvacık, Samsun."
+tldr: "Ayvacık, Samsun bölgesine hizmet veriyoruz."
 order: 44
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Ayvacık?"
-    answer: "We serve customers in Ayvacık, Samsun."
+  - question: "Ayvacık bölgesinde neler sunuyorsunuz?"
+    answer: "Ayvacık, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Ayvacık, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Ayvacık, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

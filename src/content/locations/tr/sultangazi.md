@@ -1,16 +1,16 @@
 ---
-title: "Services in Sultangazi"
-description: "Services for customers in Sultangazi, İstanbul."
+title: "Sultangazi bölgesindeki hizmetlerimiz"
+description: "Sultangazi, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Sultangazi"
-tldr: "We serve Sultangazi, İstanbul."
+tldr: "Sultangazi, İstanbul bölgesine hizmet veriyoruz."
 order: 35
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Sultangazi?"
-    answer: "We serve customers in Sultangazi, İstanbul."
+  - question: "Sultangazi bölgesinde neler sunuyorsunuz?"
+    answer: "Sultangazi, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Sultangazi, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Sultangazi, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

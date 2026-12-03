@@ -1,16 +1,16 @@
 ---
-title: "Services in Kadıköy"
-description: "Services for customers in Kadıköy, İstanbul."
+title: "Kadıköy bölgesindeki hizmetlerimiz"
+description: "Kadıköy, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Kadıköy"
-tldr: "We serve Kadıköy, İstanbul."
+tldr: "Kadıköy, İstanbul bölgesine hizmet veriyoruz."
 order: 23
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Kadıköy?"
-    answer: "We serve customers in Kadıköy, İstanbul."
+  - question: "Kadıköy bölgesinde neler sunuyorsunuz?"
+    answer: "Kadıköy, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Kadıköy, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Kadıköy, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

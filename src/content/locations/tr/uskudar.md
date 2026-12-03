@@ -1,16 +1,16 @@
 ---
-title: "Services in Üsküdar"
-description: "Services for customers in Üsküdar, İstanbul."
+title: "Üsküdar bölgesindeki hizmetlerimiz"
+description: "Üsküdar, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Üsküdar"
-tldr: "We serve Üsküdar, İstanbul."
+tldr: "Üsküdar, İstanbul bölgesine hizmet veriyoruz."
 order: 38
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Üsküdar?"
-    answer: "We serve customers in Üsküdar, İstanbul."
+  - question: "Üsküdar bölgesinde neler sunuyorsunuz?"
+    answer: "Üsküdar, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Üsküdar, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Üsküdar, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

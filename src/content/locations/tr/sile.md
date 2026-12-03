@@ -1,16 +1,16 @@
 ---
-title: "Services in Şile"
-description: "Services for customers in Şile, İstanbul."
+title: "Şile bölgesindeki hizmetlerimiz"
+description: "Şile, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Şile"
-tldr: "We serve Şile, İstanbul."
+tldr: "Şile, İstanbul bölgesine hizmet veriyoruz."
 order: 31
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Şile?"
-    answer: "We serve customers in Şile, İstanbul."
+  - question: "Şile bölgesinde neler sunuyorsunuz?"
+    answer: "Şile, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Şile, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Şile, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

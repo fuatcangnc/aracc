@@ -1,16 +1,16 @@
 ---
-title: "Services in Maltepe"
-description: "Services for customers in Maltepe, İstanbul."
+title: "Maltepe bölgesindeki hizmetlerimiz"
+description: "Maltepe, İstanbul bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Maltepe"
-tldr: "We serve Maltepe, İstanbul."
+tldr: "Maltepe, İstanbul bölgesine hizmet veriyoruz."
 order: 27
 areaType: ilce
 parent: "İstanbul"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Maltepe?"
-    answer: "We serve customers in Maltepe, İstanbul."
+  - question: "Maltepe bölgesinde neler sunuyorsunuz?"
+    answer: "Maltepe, İstanbul bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Maltepe, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Maltepe, İstanbul için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

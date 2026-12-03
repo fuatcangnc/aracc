@@ -1,16 +1,16 @@
 ---
-title: "Services in Tekkeköy"
-description: "Services for customers in Tekkeköy, Samsun."
+title: "Tekkeköy bölgesindeki hizmetlerimiz"
+description: "Tekkeköy, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Tekkeköy"
-tldr: "We serve Tekkeköy, Samsun."
+tldr: "Tekkeköy, Samsun bölgesine hizmet veriyoruz."
 order: 52
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Tekkeköy?"
-    answer: "We serve customers in Tekkeköy, Samsun."
+  - question: "Tekkeköy bölgesinde neler sunuyorsunuz?"
+    answer: "Tekkeköy, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Tekkeköy, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Tekkeköy, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.

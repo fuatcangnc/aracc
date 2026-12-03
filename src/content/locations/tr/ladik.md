@@ -1,16 +1,16 @@
 ---
-title: "Services in Ladik"
-description: "Services for customers in Ladik, Samsun."
+title: "Ladik bölgesindeki hizmetlerimiz"
+description: "Ladik, Samsun bölgesindeki müşterilerimize sunduğumuz hizmetler."
 place: "Ladik"
-tldr: "We serve Ladik, Samsun."
+tldr: "Ladik, Samsun bölgesine hizmet veriyoruz."
 order: 50
 areaType: ilce
 parent: "Samsun"
 country: TR
 draft: true
 faqs:
-  - question: "What do you offer in Ladik?"
-    answer: "We serve customers in Ladik, Samsun."
+  - question: "Ladik bölgesinde neler sunuyorsunuz?"
+    answer: "Ladik, Samsun bölgesindeki müşterilerimize hizmet veriyoruz."
 ---
 
-This page is a draft for Ladik, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bu sayfa Ladik, Samsun için bir taslak. İşletmenin bu bölgeye neden hizmet verdiğini, oradaki bilinen bir noktadan yol tarifini ve birlikte çalıştığı yerel kuruluşları yazın.
