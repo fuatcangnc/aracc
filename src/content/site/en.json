@@ -1173,6 +1173,7 @@
     "somethingElse": "Something else",
     "prevReviews": "Previous reviews",
     "nextReviews": "Next reviews",
-    "rating": "{rating} out of 5"
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
   }
 }

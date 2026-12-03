@@ -1173,6 +1173,7 @@
     "somethingElse": "Başka bir şey",
     "prevReviews": "Önceki yorumlar",
     "nextReviews": "Sonraki yorumlar",
-    "rating": "5 üzerinden {rating}"
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
   }
 }
